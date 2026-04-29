@@ -1,0 +1,41 @@
+{
+  "etl": {
+    "input_file": "orders.json",
+    "output_file": "snowflake_mock.csv",
+    "partition_output_dir": "output/partitions",
+    "chunk_size": 10000,
+    "valid_regions": [
+      "US",
+      "EU",
+      "APAC",
+      "LATAM",
+      "EMEA"
+    ]
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
+    "datefmt": "%Y-%m-%d %H:%M:%S",
+    "log_file": "etl_run.log"
+  },
+  "snowflake": {
+    "account": "yk74321.ap-southeast-1",
+    "database": "YOUR_DATABASE",
+    "schema": "YOUR_SCHEMA",
+    "warehouse": "YOUR_WAREHOUSE",
+    "role": "YOUR_ROLE",
+    "table": "orders_summary",
+    "oauth": {
+      "auth_endpoint": "https://yk74321.ap-southeast-1.snowflakecomputing.com/oauth/authorize",
+      "token_endpoint": "https://yk74321.ap-southeast-1.snowflakecomputing.com/oauth/token-request",
+      "client_id": "YOUR_CLIENT_ID",
+      "redirect_uri": "http://localhost:8080/callback",
+      "scope": "session:role:YOUR_ROLE"
+    }
+  },
+  "retry": {
+    "max_attempts": 3,
+    "delay_seconds": 2,
+    "backoff_factor": 2
+  }
+}

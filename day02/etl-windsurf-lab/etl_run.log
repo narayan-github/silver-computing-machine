@@ -1,0 +1,20 @@
+2026-04-29 12:25:37 | INFO     | etl | ════════════════════════════════════════════════════════════
+2026-04-29 12:25:37 | INFO     | etl |   ETL Pipeline (Robust Version) — START
+2026-04-29 12:25:37 | INFO     | etl | ════════════════════════════════════════════════════════════
+2026-04-29 12:25:37 | WARNING  | root | Negative amount found in order 4: -50. Skipping.
+2026-04-29 12:25:37 | INFO     | etl.transform | Processed 3 valid records.
+2026-04-29 12:25:37 | INFO     | etl.load | 💾 Saved mock output → snowflake_mock.csv
+2026-04-29 12:25:37 | INFO     | etl.load_partitioned | 📁 Partitioned output written to 'output/partitions'
+2026-04-29 12:25:37 | INFO     | etl | ════════════════════════════════════════════════════════════
+2026-04-29 12:25:37 | INFO     | etl |   ETL Pipeline — COMPLETED SUCCESSFULLY ✅
+2026-04-29 12:25:37 | INFO     | etl | ════════════════════════════════════════════════════════════
+2026-04-29 12:27:20 | INFO     | etl | ════════════════════════════════════════════════════════════
+2026-04-29 12:27:20 | INFO     | etl |   ETL Pipeline (Robust Version) — START
+2026-04-29 12:27:20 | INFO     | etl | ════════════════════════════════════════════════════════════
+2026-04-29 12:27:20 | WARNING  | root | Negative amount found in order 4: -50. Skipping.
+2026-04-29 12:27:20 | INFO     | etl.transform | Processed 3 valid records.
+2026-04-29 12:27:20 | INFO     | etl.load | 💾 Saved mock output → snowflake_mock.csv
+2026-04-29 12:27:20 | INFO     | etl.load_partitioned | 📁 Partitioned output written to 'output/partitions'
+2026-04-29 12:27:20 | INFO     | etl | ════════════════════════════════════════════════════════════
+2026-04-29 12:27:20 | INFO     | etl |   ETL Pipeline — COMPLETED SUCCESSFULLY ✅
+2026-04-29 12:27:20 | INFO     | etl | ════════════════════════════════════════════════════════════
