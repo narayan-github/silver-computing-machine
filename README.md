@@ -1,6 +1,6 @@
 # Silver Computing Machine — AI-Assisted ETL Pipeline
 
-This repository contains a production-grade ETL pipeline built as part of the Windsurf + Snowflake Lab.
+This repository contains a production-grade, AI-assisted ETL pipeline with Snowflake integration (OAuth 2.0 PKCE), data validation, unit tests, and GitHub Actions CI/CD.
 
 ## 📁 Project Structure
 - `day02/etl-windsurf-lab/`: Contains the core ETL logic.
